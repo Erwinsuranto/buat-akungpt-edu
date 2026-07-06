@@ -1,4 +1,4 @@
-#1
+# 1
 ```
 (async () => {
   const s = await (
@@ -107,7 +107,7 @@ fetch('https://chatgpt.com/api/auth/session')
   })
   .catch(err => console.error("❌ An error occurred:", err));
 ```
-#3.
+# 3
 ```
 (async () => {
   const s = await (await fetch("https://chatgpt.com/api/auth/session", { credentials: "include" })).json();
